@@ -1,0 +1,163 @@
+Microsoft Windows [Version 10.0.19045.6093]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Windows\system32>chkdsk F: /f /r /x
+The type of the file system is NTFS.
+
+Stage 1: Examining basic file system structure ...
+  853504 file records processed.
+File verification completed.
+ Phase duration (File record verification): 50.69 seconds.
+  19746 large file records processed.
+ Phase duration (Orphan file record recovery): 0.00 milliseconds.
+  0 bad file records processed.
+ Phase duration (Bad file record checking): 0.17 milliseconds.
+
+Stage 2: Examining file name linkage ...
+CHKDSK discovered free space marked as allocated in the bitmap for index $I30 for file 5.
+Inserting an index entry into index $O of file 19.
+Inserting an index entry into index $O of file 19.
+Inserting an index entry into index $O of file 19.
+  18396 reparse records processed.
+Deleting index entry WORD-W~1 in index $I30 of file B52D8.
+Deleting index entry YOCTO-~1 in index $I30 of file B52D8.
+Deleting index entry regexps-uri.js in index $I30 of file C1FFE.
+Deleting index entry regexps-uri.js.map in index $I30 of file C1FFE.
+Deleting index entry REGEXP~2.JS in index $I30 of file C1FFE.
+Deleting index entry REGEXP~2.MAP in index $I30 of file C1FFE.
+Deleting index entry mailto.js in index $I30 of file C200E.
+Deleting index entry mailto.js.map in index $I30 of file C200E.
+Deleting index entry MAILTO~1.MAP in index $I30 of file C200E.
+Deleting index entry ws.js in index $I30 of file C200E.
+Deleting index entry node in index $I30 of file C202C.
+Deleting index entry dep-DmY5m86w.js in index $I30 of file C2038.
+Deleting index entry DEP-DM~1.JS in index $I30 of file C2038.
+Deleting index entry dep-Drtntmtt.js in index $I30 of file C2038.
+Deleting index entry DEP-DR~1.JS in index $I30 of file C2038.
+Deleting index entry dep-DZ2tZksn.js in index $I30 of file C2038.
+Deleting index entry DEP-DZ~1.JS in index $I30 of file C2038.
+Deleting index entry dep-JtmpCfr0.js in index $I30 of file C2038.
+Deleting index entry DEP-JT~1.JS in index $I30 of file C2038.
+Deleting index entry PACKAG~1.JSO in index $I30 of file C2062.
+Deleting index entry COMPON~1 in index $I30 of file C2070.
+Deleting index entry tools in index $I30 of file C2161.
+Deleting index entry node_modules.asar.unpacked in index $I30 of file C21D0.
+Deleting index entry NODE_M~1.UNP in index $I30 of file C21D0.
+Deleting index entry out in index $I30 of file C21D0.
+Deleting index entry resources in index $I30 of file C21D0.
+Deleting index entry RESOUR~1 in index $I30 of file C21D0.
+Deleting index entry vscode-oniguruma in index $I30 of file C2630.
+Deleting index entry vscode-regexpp in index $I30 of file C2630.
+Deleting index entry vscode-textmate in index $I30 of file C2630.
+Deleting index entry VSCODE~1 in index $I30 of file C2630.
+Deleting index entry VSCODE~3 in index $I30 of file C2630.
+Deleting index entry VSCODE~4 in index $I30 of file C2630.
+Deleting index entry windows-foreground-love in index $I30 of file C2630.
+Deleting index entry WINDOW~1 in index $I30 of file C2630.
+Deleting index entry wrappy in index $I30 of file C2630.
+Deleting index entry yauzl in index $I30 of file C2630.
+Deleting index entry yazl in index $I30 of file C2630.
+Deleting index entry lib in index $I30 of file C27FD.
+Deleting index entry commonjs-browser in index $I30 of file C2BD2.
+Deleting index entry COMMON~1 in index $I30 of file C2BD2.
+Deleting index entry esm-browser in index $I30 of file C2BD2.
+Deleting index entry ESM-BR~1 in index $I30 of file C2BD2.
+Deleting index entry rng-browser.js in index $I30 of file C2BD2.
+Deleting index entry RNG-BR~1.JS in index $I30 of file C2BD2.
+Deleting index entry stringify.js in index $I30 of file C2BD2.
+Deleting index entry STRING~1.JS in index $I30 of file C2BD2.
+Deleting index entry v35.js in index $I30 of file C2BD2.
+Deleting index entry dist in index $I30 of file C2C2A.
+Deleting index entry build in index $I30 of file C2C39.
+Deleting index entry package.json in index $I30 of file C2C39.
+Deleting index entry PACKAG~1.JSO in index $I30 of file C2C39.
+Deleting index entry vsda.d.ts in index $I30 of file C2C41.
+Deleting index entry vsda.js in index $I30 of file C2C41.
+Deleting index entry VSDAD~1.TS in index $I30 of file C2C41.
+Deleting index entry vsda_bg.wasm in index $I30 of file C2C41.
+Deleting index entry vsda_bg.wasm.d.ts in index $I30 of file C2C41.
+Deleting index entry VSDA_B~1.TS in index $I30 of file C2C41.
+Deleting index entry VSDA_B~1.WAS in index $I30 of file C2C41.
+Deleting index entry index-no-csp.html in index $I30 of file C2CFA.
+Deleting index entry INDEX-~1.HTM in index $I30 of file C2CFA.
+Deleting index entry index.html in index $I30 of file C2CFA.
+Deleting index entry INDEX~1.HTM in index $I30 of file C2CFA.
+Deleting index entry service-worker.js in index $I30 of file C2CFA.
+Deleting index entry SERVIC~1.JS in index $I30 of file C2CFA.
+  1237610 index entries processed.
+Index verification completed.
+ Phase duration (Index verification): 5.67 minutes.
+CHKDSK is scanning unindexed files for reconnect to their original directory.
+Recovering orphaned file found.000 (15) into directory file 5.
+Recovering orphaned file DUMPST~1.LOG (2D7) into directory file 5.
+Recovering orphaned file DumpStack.log (2D7) into directory file 5.
+Recovering orphaned file FREEDO~1 (7B9) into directory file 5.
+Recovering orphaned file freedom figthers (7B9) into directory file 5.
+Recovering orphaned file DUMPST~1.TMP (B23) into directory file 5.
+Recovering orphaned file DumpStack.log.tmp (B23) into directory file 5.
+Recovering orphaned file pagefile.sys (1001) into directory file 5.
+Recovering orphaned file GOGGAM~1 (3303) into directory file 5.
+Recovering orphaned file GOG Games (3303) into directory file 5.
+Skipping further messages about recovering orphans.
+  87 unindexed files scanned.
+  25 unindexed files recovered to original directory.
+ Phase duration (Orphan reconnection): 0.00 milliseconds.
+CHKDSK is recovering remaining unindexed files.
+  62 unindexed files recovered to lost and found.
+    Lost and found is located at \found.001
+
+ Phase duration (Orphan recovery to lost and found): 0.00 milliseconds.
+  18396 reparse records processed.
+ Phase duration (Reparse point and Object ID verification): 10.07 seconds.
+
+Stage 3: Examining security descriptors ...
+Repairing the security file record segment.
+Inserting an index entry with Id 245B into index $SDH of file 9.
+Repairing the security file record segment.
+Deleting an index entry with Id 2466 from index $SII of file 9.
+Deleting an index entry with Id 2467 from index $SII of file 9.
+Creating default security descriptor for undefined security ID 2466.
+Creating default security descriptor for undefined security ID 2467.
+Cleaning up 809 unused index entries from index $SII of file 9.
+Cleaning up 809 unused index entries from index $SDH of file 9.
+Cleaning up 809 unused security descriptors.
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 480.02 milliseconds.
+  192053 data files processed.
+ Phase duration (Data attribute verification): 0.50 milliseconds.
+CHKDSK is verifying Usn Journal...
+Usn Journal verification completed.
+
+Stage 4: Looking for bad clusters in user file data ...
+  853488 files processed.
+File data verification completed.
+ Phase duration (User file recovery): 2.68 hours.
+
+Stage 5: Looking for bad, free clusters ...
+  7653693 free clusters processed.
+Free space verification is complete.
+ Phase duration (Free space recovery): 0.00 milliseconds.
+Correcting errors in the master file table's (MFT) BITMAP attribute.
+CHKDSK discovered free space marked as allocated in the volume bitmap.
+
+Windows has made corrections to the file system.
+No further action is required.
+
+ 224235289 KB total disk space.
+ 192322616 KB in 606978 files.
+    362396 KB in 192067 indexes.
+         0 KB in bad sectors.
+    935505 KB in use by the system.
+     65536 KB occupied by the log file.
+  30614772 KB available on disk.
+
+      4096 bytes in each allocation unit.
+  56058822 total allocation units on disk.
+   7653693 allocation units available on disk.
+Total duration: 2.79 hours (10072221 ms).
+
+C:\Windows\system32>
+
+C:\Windows\system32>
+
+C:\Windows\system32>
